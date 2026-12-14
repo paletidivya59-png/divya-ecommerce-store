@@ -1,5 +1,30 @@
 # React + Vite
 
+# Divya E-commerce Store
+
+A responsive E-commerce website built using React and Vite.
+
+## 🌐 Live Demo
+
+[Click here to visit my E-commerce Website](https://divya-ecommerce-store.vercel.app/)
+
+## 🚀 Technologies Used
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+## 📦 Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## 👩‍💻 Developer
+Paleti Divya
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
